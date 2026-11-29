@@ -9,7 +9,7 @@ pre: " <b> 1.7. </b> "
 ### Week 7 Objectives:
 
 * Finish AWS Cloud Practitioner Essentials with Module 13 (Well-Architected).
-* Make shop-ai's ordering flow resilient: prevent duplicate orders (idempotency), handle SQS queue failures, send email through Amazon SES.
+* Make Black Magic Laptop & PC components E-commerce's ordering flow resilient: prevent duplicate orders (idempotency), handle SQS queue failures, send email through Amazon SES.
 * Manage the project infrastructure with CDK v2 and cdk-nag security checks.
 
 ### Tasks to be carried out this week:

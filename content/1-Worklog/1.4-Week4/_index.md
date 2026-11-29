@@ -8,7 +8,7 @@ pre: " <b> 1.4. </b> "
 
 ### Week 4 Objectives:
 
-* Start my part of the shop-ai project: sign-up (Cognito PreSignUp), safe ordering with DynamoDB, and the web interface.
+* Start my part of the Black Magic Laptop & PC components E-commerce project: sign-up (Cognito PreSignUp), safe ordering with DynamoDB, and the web interface.
 * Finish the cart module: guest cart, cart merge and the server-side cart API.
 * Study AI/ML and data analytics services (Module 8 of AWS Cloud Practitioner Essentials).
 

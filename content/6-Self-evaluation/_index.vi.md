@@ -8,7 +8,7 @@ pre: " <b> 6. </b> "
 
 Trong suốt thời gian thực tập tại **Công ty TNHH Amazon Web Services Việt Nam** (chương trình First Cloud AI Journey) từ **14/09/2026** đến **14/12/2026**, tôi đã có cơ hội học các dịch vụ AWS cốt lõi qua các bài lab, sau đó áp dụng ngay vào một sản phẩm thật cùng nhóm.
 
-Tôi tham gia xây dựng **shop-ai**, một trang thương mại điện tử Serverless bán laptop và linh kiện PC có AI gợi ý sản phẩm mua kèm. Tôi trực tiếp làm các phần xem sản phẩm, giỏ hàng, đặt hàng qua hàng đợi SQS, gửi email bằng SES, đăng nhập bằng Cognito và trang quản trị sản phẩm. Ngoài ra, tôi viết hạ tầng bằng CDK, viết kiểm thử E2E chạy trong CI, và cùng nhóm phát hành các bản v0.1.0, v0.2.0 và v1.0.0 lên môi trường production. Qua đó tôi cải thiện rõ rệt các kỹ năng thiết kế kiến trúc trên AWS, lập trình, kiểm thử, viết tài liệu (blog, workshop) và làm việc nhóm qua GitHub.
+Tôi tham gia xây dựng **Black Magic Laptop & PC components E-commerce**, một trang thương mại điện tử Serverless bán laptop và linh kiện PC có AI gợi ý sản phẩm mua kèm. Tôi trực tiếp làm các phần xem sản phẩm, giỏ hàng, đặt hàng qua hàng đợi SQS, gửi email bằng SES, đăng nhập bằng Cognito và trang quản trị sản phẩm. Ngoài ra, tôi viết hạ tầng bằng CDK, viết kiểm thử E2E chạy trong CI, và cùng nhóm phát hành các bản v0.1.0, v0.2.0 và v1.0.0 lên môi trường production. Qua đó tôi cải thiện rõ rệt các kỹ năng thiết kế kiến trúc trên AWS, lập trình, kiểm thử, viết tài liệu (blog, workshop) và làm việc nhóm qua GitHub.
 
 Về tác phong, tôi luôn cố gắng hoàn thành nhiệm vụ đúng hạn, theo đúng quy trình của nhóm (issue, pull request, review, nhánh release) và chủ động trao đổi khi gặp vướng mắc.
 

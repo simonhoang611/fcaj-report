@@ -32,7 +32,7 @@ Buổi Watch Party dạng hybrid tại TP.HCM, xem trực tiếp sự kiện AWS
 #### Track Builders / AI: bóc tách kiến trúc
 
 - Solutions Architect và kỹ sư AWS chia sẻ cách thiết kế luồng dữ liệu, tối ưu hệ quản trị cơ sở dữ liệu, dựng nền tảng và kết nối API.
-- Người tham dự có thể mang các vướng mắc về kiến trúc của mình để hỏi trực tiếp chuyên gia.
+- Người tham dự có thể mang các vướng mắc về kiến trúc của họ để hỏi trực tiếp chuyên gia.
 
 #### Hình thức Watch Party
 

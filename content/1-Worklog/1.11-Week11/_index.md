@@ -24,7 +24,7 @@ pre: " <b> 1.11. </b> "
 
 ### Week 11 Achievements:
 
-* Released v1.0.0, the official version of shop-ai, with the team.
+* Released v1.0.0, the official version of Black Magic Laptop & PC components E-commerce, with the team.
 
 * Finished Workshop chapter 5.4 (sales flow):
   * 24 screenshots from a separately deployed shop on AWS

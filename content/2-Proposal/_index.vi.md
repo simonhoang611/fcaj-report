@@ -8,7 +8,7 @@ pre: " <b> 2. </b> "
 
 # Black Magic: web bán linh kiện máy tính có gợi ý sản phẩm, chạy serverless trên AWS
 
-Nhóm shop-ai: Nguyễn Hiếu An (trưởng nhóm), Nguyễn Minh Hoàng, Nguyễn Trọng Nhân. Chương trình FCAJ, OJT từ 14/09/2026.
+Nhóm Black Magic Laptop & PC components E-commerce: Nguyễn Hiếu An (trưởng nhóm), Nguyễn Minh Hoàng, Nguyễn Trọng Nhân. Chương trình FCAJ, OJT từ 14/09/2026.
 
 Mã nguồn: [github.com/hhieuann/shop-ai](https://github.com/hhieuann/shop-ai)
 
@@ -48,7 +48,7 @@ Kết quả chỉ được bật khi qua ngưỡng chất lượng; dữ liệu 
 
 Toàn bộ ở vùng Singapore (`ap-southeast-1`), riêng AWS WAF của CloudFront ở `us-east-1`.
 
-![Sơ đồ kiến trúc AWS của shop-ai: CloudFront, WAF, Cognito, API Gateway, Lambda theo module, DynamoDB, SQS, SNS, SES, EventBridge Scheduler](shop-ai-architecture.png)
+![Sơ đồ kiến trúc AWS của Black Magic Laptop & PC components E-commerce: CloudFront, WAF, Cognito, API Gateway, Lambda theo module, DynamoDB, SQS, SNS, SES, EventBridge Scheduler](shop-ai-architecture.png)
 
 Sơ đồ dựng bản đầu với AI hỗ trợ, nhóm đối chiếu từng thành phần, mũi tên và quyền đọc/ghi bảng với code CDK rồi sửa lại.
 

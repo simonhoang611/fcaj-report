@@ -12,7 +12,7 @@ Nhật ký này ghi lại công việc của tôi trong kỳ thực tập từ 1
 
 **Tuần 2:** [Hybrid DNS, Lambda, Systems Manager, CloudFormation và CDK, kiểm soát chi phí, VPC Endpoint và WAF](1.2-week2/)
 
-**Tuần 3:** [Dịch vụ bảo mật và quản trị AWS, ECS; khởi động dự án nhóm shop-ai](1.3-week3/)
+**Tuần 3:** [Dịch vụ bảo mật và quản trị AWS, ECS; khởi động dự án nhóm Black Magic Laptop & PC components E-commerce](1.3-week3/)
 
 **Tuần 4:** [Đăng ký với Cognito PreSignUp, đặt hàng an toàn bằng DynamoDB transaction, giỏ hàng phía server, AI/ML và phân tích dữ liệu](1.4-week4/)
 

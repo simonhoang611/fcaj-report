@@ -9,7 +9,7 @@ pre: " <b> 1.6. </b> "
 ### Mục tiêu tuần 6:
 
 * Cùng nhóm phát hành bản đầu tiên v0.1.0 lên production.
-* Rà lại toàn bộ kiến thức đã học từ tuần 1 đến tuần 5, bổ sung các dịch vụ mà dự án shop-ai dùng nhưng chưa học bài bản.
+* Rà lại toàn bộ kiến thức đã học từ tuần 1 đến tuần 5, bổ sung các dịch vụ mà dự án Black Magic Laptop & PC components E-commerce dùng nhưng chưa học bài bản.
 * Nắm cách API Gateway (HTTP API) xác thực bằng JWT của Cognito, cách SNS và SQS phối hợp, cách lưu bí mật và chạy job theo lịch.
 * Nắm cách bảo vệ web tĩnh trên S3 bằng CloudFront, cách giám sát (X-Ray, Logs Insights, alarm) và cách CI/CD vào AWS bằng OIDC.
 
@@ -26,7 +26,7 @@ pre: " <b> 1.6. </b> "
 
 ### Kết quả đạt được tuần 6:
 
-* Cùng nhóm phát hành v0.1.0, bản đầu tiên của shop-ai, lên production ngày 19/10.
+* Cùng nhóm phát hành v0.1.0, bản đầu tiên của Black Magic Laptop & PC components E-commerce, lên production ngày 19/10.
 
 * Rà lại kiến thức 5 tuần đầu và lấp được các chỗ còn thiếu so với kiến trúc thật của shop-ai.
 

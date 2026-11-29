@@ -9,7 +9,7 @@ pre: " <b> 1.6. </b> "
 ### Week 6 Objectives:
 
 * Release the first version v0.1.0 to production with the team.
-* Review everything learned in weeks 1 to 5 and fill in the services shop-ai uses that I had not studied properly.
+* Review everything learned in weeks 1 to 5 and fill in the services Black Magic Laptop & PC components E-commerce uses that I had not studied properly.
 * Understand how API Gateway (HTTP API) authenticates with Cognito JWTs, how SNS and SQS work together, how to store secrets and run scheduled jobs.
 * Understand protecting a static site on S3 with CloudFront, monitoring (X-Ray, Logs Insights, alarms) and CI/CD into AWS with OIDC.
 
@@ -26,9 +26,9 @@ pre: " <b> 1.6. </b> "
 
 ### Week 6 Achievements:
 
-* Released v0.1.0, the first version of shop-ai, to production with the team on 19/10.
+* Released v0.1.0, the first version of Black Magic Laptop & PC components E-commerce, to production with the team on 19/10.
 
-* Reviewed the first 5 weeks and filled the gaps compared with shop-ai's real architecture.
+* Reviewed the first 5 weeks and filled the gaps compared with Black Magic Laptop & PC components E-commerce's real architecture.
 
 * Authentication and APIs:
   * Understood how Cognito User Pools issue ID tokens, access tokens and user groups

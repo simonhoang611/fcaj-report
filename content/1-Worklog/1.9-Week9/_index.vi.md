@@ -8,7 +8,7 @@ pre: " <b> 1.9. </b> "
 
 ### Mục tiêu tuần 9:
 
-* Làm lại các trang đơn hàng của shop-ai theo kế hoạch 5 phần, bắt đầu từ các thành phần giao diện dùng chung.
+* Làm lại các trang đơn hàng của Black Magic Laptop & PC components E-commerce theo kế hoạch 5 phần, bắt đầu từ các thành phần giao diện dùng chung.
 * Cùng nhóm nghiệm thu và phát hành bản ứng viên v1.0.0-rc.1.
 * Cải tiến đăng nhập và làm chức năng quên mật khẩu với Amazon Cognito; đăng bài blog 2 về SQS (11/11).
 

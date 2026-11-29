@@ -12,7 +12,7 @@ This worklog records my work during the internship from 14/09/2026 to 14/12/2026
 
 **Week 2:** [Hybrid DNS, Lambda, Systems Manager, CloudFormation and CDK, cost control, VPC Endpoint and WAF](1.2-week2/)
 
-**Week 3:** [AWS security and governance services, ECS; kick off the team project shop-ai](1.3-week3/)
+**Week 3:** [AWS security and governance services, ECS; kick off the team project Black Magic Laptop & PC components E-commerce](1.3-week3/)
 
 **Week 4:** [Sign-up with Cognito PreSignUp, safe ordering with DynamoDB transactions, server-side cart, AI/ML and data analytics](1.4-week4/)
 

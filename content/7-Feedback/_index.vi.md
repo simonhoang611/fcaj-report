@@ -9,7 +9,7 @@ pre: " <b> 7. </b> "
 ### Đánh giá chung
 
 **1. Môi trường làm việc**  
-Môi trường học và làm việc rất cởi mở. Lộ trình học trên Cloud Journey rõ ràng, có track nền tảng bắt buộc rồi mới đến các track chuyên sâu, nên tôi biết mình cần học gì trước, học gì sau. Các buổi sự kiện tại văn phòng ở tòa nhà Bitexco giúp tôi được gặp gỡ cộng đồng và nghe chia sẻ trực tiếp từ các chuyên gia.
+Môi trường học và làm việc rất cởi mở. Lộ trình học trên Cloud Journey rõ ràng, có track nền tảng bắt buộc rồi mới đến các track chuyên sâu, nên tôi biết cần học gì trước, học gì sau. Các buổi sự kiện tại văn phòng ở tòa nhà Bitexco giúp tôi được gặp gỡ cộng đồng và nghe chia sẻ trực tiếp từ các chuyên gia.
 
 **2. Sự hỗ trợ của mentor / team admin**  
 Mentor và team admin hỗ trợ nhiệt tình khi nhóm có vướng mắc, đồng thời để nhóm tự tìm hiểu và tự đưa ra quyết định thiết kế. Cách hỗ trợ này giúp tôi chủ động hơn và hiểu sâu vấn đề hơn là chỉ được đưa đáp án.

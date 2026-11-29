@@ -9,7 +9,7 @@ pre: " <b> 1.7. </b> "
 ### Mục tiêu tuần 7:
 
 * Hoàn thành khoá AWS Cloud Practitioner Essentials với Module 13 (Well-Architected).
-* Làm cho luồng đặt hàng của shop-ai bền vững: chống tạo đơn trùng (idempotency), xử lý lỗi hàng đợi SQS, gửi email qua Amazon SES.
+* Làm cho luồng đặt hàng của Black Magic Laptop & PC components E-commerce bền vững: chống tạo đơn trùng (idempotency), xử lý lỗi hàng đợi SQS, gửi email qua Amazon SES.
 * Đưa hạ tầng dự án qua CDK v2 kèm kiểm tra bảo mật cdk-nag.
 
 ### Các công việc cần triển khai trong tuần này:

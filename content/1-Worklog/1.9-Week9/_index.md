@@ -8,7 +8,7 @@ pre: " <b> 1.9. </b> "
 
 ### Week 9 Objectives:
 
-* Redesign shop-ai's order pages following a 5-part plan, starting with shared UI components.
+* Redesign Black Magic Laptop & PC components E-commerce's order pages following a 5-part plan, starting with shared UI components.
 * Run acceptance and release the v1.0.0-rc.1 release candidate with the team.
 * Improve sign-in and build forgot-password with Amazon Cognito; publish blog post 2 about SQS (11/11).
 

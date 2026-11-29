@@ -63,4 +63,4 @@ Buổi khởi động cuộc thi Buildrathon của chương trình FCAJ 2026, đ
 
 <img src="/fcaj-report/images/Kickoff%20FCAJ%20Buildrathon%202026%20v%C3%A0%20Talkshow%20%E2%80%9CThe%20Thinking%20Behind%20Building%20The%20Bot%E2%80%9D.jpg" alt="Buildrathon Kickoff: Code the Future with CMC Global" width="700">
 
-> Buổi kickoff giúp tôi biết mình cần học gì, theo thứ tự nào, và nhóm sẽ xây dựng sản phẩm theo hướng nào trong suốt kỳ thực tập.
+> Buổi kickoff giúp tôi biết cần học gì, theo thứ tự nào, và nhóm sẽ xây dựng sản phẩm theo hướng nào trong suốt kỳ thực tập.

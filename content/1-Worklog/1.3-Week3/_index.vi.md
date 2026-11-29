@@ -43,6 +43,6 @@ pre: " <b> 1.3. </b> "
 
 * Triển khai được ứng dụng trên Amazon ECS: cluster, task definition, load balancer, service.
 
-* Nhóm chốt đề tài dự án shop-ai, shop thương mại điện tử bán máy tính và đồ điện tử trên AWS; mỗi thành viên đã nhận phần việc của mình.
+* Nhóm chốt đề tài dự án Black Magic Laptop & PC components E-commerce, shop thương mại điện tử bán máy tính và đồ điện tử trên AWS; mỗi thành viên đã nhận phần việc riêng.
 
 * Tham gia 2 sự kiện: AWS Cloud Day and AI Day Hanoi - Watch Party (29/09) và Fireside Chat with Dr. Werner (02/10).

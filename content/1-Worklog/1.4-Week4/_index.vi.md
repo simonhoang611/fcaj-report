@@ -8,7 +8,7 @@ pre: " <b> 1.4. </b> "
 
 ### Mục tiêu tuần 4:
 
-* Bắt đầu làm phần việc của mình trong dự án shop-ai: đăng ký tài khoản (Cognito PreSignUp), đặt hàng an toàn với DynamoDB, giao diện web.
+* Bắt đầu làm phần việc của tôi trong dự án Black Magic Laptop & PC components E-commerce: đăng ký tài khoản (Cognito PreSignUp), đặt hàng an toàn với DynamoDB, giao diện web.
 * Làm xong module giỏ hàng: giỏ khách vãng lai, gộp giỏ và API giỏ phía server.
 * Học nhóm dịch vụ AI/ML và phân tích dữ liệu (Module 8 khoá AWS Cloud Practitioner Essentials).
 

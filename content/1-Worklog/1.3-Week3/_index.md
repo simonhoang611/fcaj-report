@@ -43,6 +43,6 @@ pre: " <b> 1.3. </b> "
 
 * Deployed an application on Amazon ECS: cluster, task definition, load balancer, service.
 
-* The team decided on the project shop-ai, an e-commerce shop for computers and electronics on AWS; each member received their part of the work.
+* The team decided on the project Black Magic Laptop & PC components E-commerce, an e-commerce shop for computers and electronics on AWS; each member received their part of the work.
 
 * Attended 2 events: AWS Cloud Day and AI Day Hanoi - Watch Party (29/09) and Fireside Chat with Dr. Werner (02/10).

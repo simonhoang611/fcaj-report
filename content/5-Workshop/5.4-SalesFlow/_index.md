@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 5.4. </b> "
 ---
 
-This chapter walks you through rebuilding the shop-ai sales flow: adding to the cart, placing an order with an `Idempotency-Key`, the order travelling through an SQS queue to a worker that confirms it and sends an SES email, cancelling an order to restock, and an admin moving the order through delivery. It focuses on two questions: **can an order be lost when part of the system fails**, and **does clicking "place order" twice create two orders**. Finish 5.1 Introduction, 5.2 Prerequisite and 5.3 Infrastructure first: the sandbox stacks `shop-sbx-<name>-api` and `shop-sbx-<name>-web` must be deployed to your account. In this chapter `<name>` is the value you used in `-c owner=<name>` when deploying.
+This chapter walks you through rebuilding the Black Magic Laptop & PC components E-commerce sales flow: adding to the cart, placing an order with an `Idempotency-Key`, the order travelling through an SQS queue to a worker that confirms it and sends an SES email, cancelling an order to restock, and an admin moving the order through delivery. It focuses on two questions: **can an order be lost when part of the system fails**, and **does clicking "place order" twice create two orders**. Finish 5.1 Introduction, 5.2 Prerequisite and 5.3 Infrastructure first: the sandbox stacks `shop-sbx-<name>-api` and `shop-sbx-<name>-web` must be deployed to your account. In this chapter `<name>` is the value you used in `-c owner=<name>` when deploying.
 
 #### Goals
 

@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 5.5. </b> "
 ---
 
-This chapter walks you through rebuilding the recommendation part of shop-ai: generating data and evaluating the models locally, running the nightly recommendation pipeline on AWS, checking that user data is anonymized, and running a recommendation poisoning experiment. Finish 5.1 Introduction, 5.2 Prerequisite and 5.3 Infrastructure first: the sandbox stack `shop-sbx-<name>` must be deployed to your account. In this chapter `<name>` is the name you used in `-c owner=<name>` when deploying.
+This chapter walks you through rebuilding the recommendation part of Black Magic Laptop & PC components E-commerce: generating data and evaluating the models locally, running the nightly recommendation pipeline on AWS, checking that user data is anonymized, and running a recommendation poisoning experiment. Finish 5.1 Introduction, 5.2 Prerequisite and 5.3 Infrastructure first: the sandbox stack `shop-sbx-<name>` must be deployed to your account. In this chapter `<name>` is the name you used in `-c owner=<name>` when deploying.
 
 #### Objectives
 
