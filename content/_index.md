@@ -11,15 +11,19 @@ chapter: false
 
 &emsp; **Full Name:** Nguyen Minh Hoang
 
+&emsp; **Phone Number:** 0763188345
+
 &emsp; **Email:** hoangminh6112006@gmail.com
 
 &emsp; **University:** FPT University, Ho Chi Minh City
 
 &emsp; **Major:** Software Engineering
 
+&emsp; **Class:** FCAJ - FPT - Season 4
+
 &emsp; **Internship Company:** Amazon Web Services Vietnam Co., Ltd.
 
-&emsp; **Internship Position:** First Cloud AI Journey (FCAJ) Intern
+&emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
 &emsp; **Internship Duration:** From 14/09/2026 to 14/12/2026
 

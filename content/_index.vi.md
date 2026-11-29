@@ -11,15 +11,19 @@ chapter: false
 
 &emsp; **Họ và tên:** Nguyễn Minh Hoàng
 
+&emsp; **Số điện thoại:** 0763188345
+
 &emsp; **Email:** hoangminh6112006@gmail.com
 
 &emsp; **Trường:** Trường Đại học FPT TP.HCM
 
 &emsp; **Ngành:** Kỹ thuật phần mềm
 
+&emsp; **Lớp:** FCAJ - FPT - Season 4
+
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Việt Nam
 
-&emsp; **Vị trí thực tập:** Thực tập sinh First Cloud AI Journey (FCAJ)
+&emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
 
 &emsp; **Thời gian thực tập:** Từ ngày 14/09/2026 đến ngày 14/12/2026
 
